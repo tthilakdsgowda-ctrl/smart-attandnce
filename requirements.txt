@@ -1,0 +1,8 @@
+# Smart Attendance System - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Required for colored terminal output (optional but recommended)
+colorama>=0.4.3
+
+# Note: Other dependencies (csv, os, datetime, collections) are part of Python standard library
+# and don't need to be installed separately

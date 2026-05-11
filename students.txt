@@ -1,0 +1,8 @@
+Rahul,1,EC001
+Rohit,2,EC002
+Priya,3,EC003
+Aman,4,EC004
+Sneha,5,EC005
+Vikram,6,EC006
+Ananya,7,EC007
+Arjun,8,EC008
